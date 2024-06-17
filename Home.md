@@ -18,7 +18,7 @@
       <td>Professor: <a href="https://github.com/agenteph">Paulo Henrique S. Barbosa</a></td>
     </tr>
     <tr>
-      <td>Aluno: <a href=" https://github.com/Faymer "> Faymerson Alves de Sousa </a></td>
+      <td>Aluno: <a href=" https://github.com/Faymer"> Faymerson Alves de Sousa </a></td>
     </tr>
   </tbody>
 </table>
